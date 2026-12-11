@@ -33,6 +33,8 @@ export class Service{
             console.log("Appwrite service :: createPost :: error",error);
         }
     }
+
+    
 }
 
 const service= new Service();
